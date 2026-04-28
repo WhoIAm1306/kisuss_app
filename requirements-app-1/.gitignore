@@ -1,0 +1,35 @@
+# backend
+backend/.env
+backend/app
+backend/*.exe
+# Локальные загрузки при запуске из backend/cmd/app (не коммитить бинарники)
+backend/cmd/app/uploads/
+# Загруженные файлы из приложения (не коммитить)
+backend/uploads/
+
+# Корневой .env (секреты) — не коммитить
+/.env
+
+# modal (локальные зависимости)
+modal/node_modules/
+
+# frontend
+frontend/node_modules
+frontend/dist
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+
+# misc
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+.md
+
+# local confluence drafts
+confluence-drafts/system-description-detailed.md
+confluence-drafts/system-description-confluence.wiki
+confluence-drafts/requirements-accounting-regulation-detailed.md
+confluence-drafts/requirements-accounting-regulation-confluence.wiki
